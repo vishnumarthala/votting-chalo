@@ -14,12 +14,12 @@ test('the opponent is named in one place and the parody name reaches the legend,
   assert.ok(C.MODE.intro.includes(O.full));
 });
 
-test('every page carries the parody disclaimer and the not-official notice', () => {
+test('every page with the game carries the parody disclaimer', () => {
   assert.equal(C.NEWS.disclaimer, C.DISCLAIMER);
   for (const f of ['index.html', 'gamification/index.html']) {
     const html = fs.readFileSync(path.join(__dirname, '..', f), 'utf8');
     assert.ok(html.includes(C.OPPONENT.full), f + ': parody name');
-    assert.ok(html.includes('Not an official YSRCP website'), f + ': not-official notice');
+    assert.ok(html.includes('Political satire and parody'), f + ': satire notice');
     assert.ok(!/all characters[^.]*are fictional/i.test(html), f + ': old contradictory disclaimer removed');
   }
 });

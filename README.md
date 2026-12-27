@@ -1,6 +1,6 @@
 # ysrcp.org
 
-The site at https://www.ysrcp.org (not an official YSRCP website). Pushing to `main`
+The site at https://www.ysrcp.org. Pushing to `main`
 deploys it on Vercel.
 
 | Page | Source |
@@ -33,7 +33,7 @@ Every game is played in the same unnamed town, so the streets stay the same from
 > Satire. The player's side is the YSRCP (brand colours: navy `#0F1B61`, green
 > `#00A651`, gold). The yellow goons are labelled TDP, spelled out as "Telugu
 > Drama Party", our satirical name. The game is opinion and comment on reported pre-election violence, not a
-> factual account; no real person is depicted. Not an official YSRCP website. The name, tags and chant are set
+> factual account; no real person is depicted. The name, tags and chant are set
 > in one place, `Content.OPPONENT` in `shared/content.js`. The game contains cartoon violence
 > against civilians (no blood), shown to criticise it: the player can only protect people, never hurt them.
 

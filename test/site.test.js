@@ -41,8 +41,8 @@ test('every local link and asset on the site exists and is deployed', () => {
   }
 });
 
-test('the SIR page says what it cannot show and that the site is unofficial', () => {
+test('the SIR page says what it cannot show and that it is not from ECI', () => {
   const html = read('sir/index.html');
   assert.ok(html.includes('Missing does not mean wrongly deleted'));
-  assert.ok(html.includes('Not an official YSRCP website'));
+  assert.ok(html.includes('not an official ECI product'));
 });

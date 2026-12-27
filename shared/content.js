@@ -11,7 +11,7 @@
   // The opposing side, in one place: change it here and every tag, chant, legend and disclaimer follows.
   const OPPONENT = { short: 'TDP', full: 'Telugu Drama Party', tag: 'TDP', leaderTag: 'TDP LEADER', chant: 'Jai TDP!' };
   const O = OPPONENT, OPP_GOONS = `${O.short} (${O.full}) goons`;
-  const DISCLAIMER = `Political satire and parody. ‘${O.full}’ is our satirical name; the game is opinion and comment on reported pre-election violence, not a factual account. No real person is depicted. Not an official YSRCP website.`;
+  const DISCLAIMER = `Political satire and parody. ‘${O.full}’ is our satirical name; the game is opinion and comment on reported pre-election violence, not a factual account. No real person is depicted.`;
 
   const MODE = {
     title: 'Nomination Day',
