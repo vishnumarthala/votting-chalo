@@ -14,8 +14,12 @@ const TYPES = {
   '.svg': 'image/svg+xml',
   '.png': 'image/png',
   '.webp': 'image/webp',
+  '.woff2': 'font/woff2',
+  '.csv': 'text/csv; charset=utf-8',
+  '.txt': 'text/plain; charset=utf-8',
+  '.xml': 'application/xml; charset=utf-8',
 };
-const PUBLIC = ['index.html', 'gamification', 'shared', 'client'];
+const PUBLIC = ['index.html', 'gamification', 'shared', 'client', 'sir', 'site', 'robots.txt', 'sitemap.xml'];
 // same redirects as vercel.json
 const REDIRECTS = Object.fromEntries(require('../vercel.json').redirects.map((r) => [r.source, r.destination]));
 // the live player count, kept in memory locally (Redis on Vercel)

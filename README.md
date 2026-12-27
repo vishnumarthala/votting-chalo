@@ -1,3 +1,21 @@
+# ysrcp.org
+
+The site at https://www.ysrcp.org, an independent supporter site (not an official YSRCP website). Pushing to `main`
+deploys it on Vercel.
+
+| Page | Source |
+| --- | --- |
+| `/` home: voter roll finding, how to get back on the roll, games, about | `index.html` |
+| `/sir` voters missing from the final SIR roll, by constituency and booth | generated, see below |
+| `/gamification` the game *The Death of Democracy* | `gamification/`, `client/`, `shared/` |
+
+New top-level files and folders must also be listed in `.vercelignore` and in `PUBLIC` in `scripts/serve.js`.
+
+**Updating the voter figures.** `tools/sir/recount.py` compares the rolls and writes `tools/sir/data.json` and the CSVs
+in `sir/` (its header lists the inputs). `python3 tools/sir/publish.py` then writes `sir/index.html` from
+`tools/sir/template.html`, plus `site/sir.json` and `site/ap-map.svg` for the home page. Do not edit those three by
+hand. `npm test` fails if the figure typed into a headline no longer matches the data.
+
 # The Death of Democracy 🗳️
 
 A satirical top-down game set in a small Andhra Pradesh town. It is nomination day: walk your YSRCP
@@ -168,7 +186,7 @@ The structure follows the mantarjantar.com approach: plain JavaScript, Canvas 2D
 and a deterministic simulation shared between browser and Node. All code, text and art here are original.
 
 ```
-index.html          home page: welcome + play card (links to /gamification), games-played counter
+index.html          home page (links to /sir and /gamification, games-played counter)
 gamification/       the game page (menu, pause, touch buttons, CSS), served at /gamification
 vercel.json         redirects /Gamification, /game, /play -> /gamification
 shared/             DOM-free UMD modules (browser + Node)

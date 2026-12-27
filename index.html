@@ -3,9 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="Welcome to The Death of Democracy: a satirical game about nomination day in Andhra Pradesh. Walk your YSRCP candidate to the RO Office past police and TDP (Telugu Drama Party) goons while Democracy bleeds from 100% to 0%.">
+<title>Is your name on Andhra Pradesh’s new voter roll? · ysrcp.org</title>
+<meta name="description" content="47.5 lakh voters on Andhra Pradesh's 2025 roll are missing from the final SIR roll. See your constituency, check your name and learn how to get back on. An independent supporter site.">
 <meta name="theme-color" content="#0f1b61">
-<title>The Death of Democracy</title>
+<link rel="canonical" href="https://www.ysrcp.org/">
+<meta property="og:title" content="47.5 lakh Andhra voters are missing from the new roll">
+<meta property="og:description" content="See your constituency, check your name and learn how to get back on.">
+<meta property="og:url" content="https://www.ysrcp.org/">
+<meta property="og:type" content="website">
+<link rel="icon" href="/site/icon.svg">
 <script>
 // Vercel Web Analytics (cookieless): visitors and page views, free on Hobby. Not loaded on localhost.
 if (!/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)) {
@@ -14,84 +20,203 @@ if (!/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)) {
   document.head.appendChild(vaScript);
 }
 </script>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E🗳️%3C/text%3E%3C/svg%3E">
 <style>
-:root{--green:#00a651;--deep:#0f1b61;--navy2:#1a2d8a;--gold:#ffd700;--ink:#1d1a16;--paper:#f3ecdc;--red:#b71c1c;--muted:#6b5a48}
-*{box-sizing:border-box;margin:0;padding:0}
-html{background:#0a1030}
-body{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:28px 16px calc(24px + env(safe-area-inset-bottom));
-  font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#fff;
-  background:radial-gradient(1200px 700px at 50% -10%,#1d2f8f 0%,rgba(15,27,97,0) 60%),linear-gradient(180deg,#0f1b61 0%,#0a1030 70%)}
-.band{position:fixed;left:0;right:0;top:0;height:6px;background:linear-gradient(90deg,var(--deep),var(--navy2) 35%,var(--green) 70%,var(--gold))}
-header{text-align:center;max-width:720px}
-.kicker{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:#cfd8ff;opacity:.9}
-.kicker:before,.kicker:after{content:"";width:26px;height:2px;background:var(--gold)}
-h1{margin-top:10px;font-size:clamp(34px,7.5vw,64px);font-weight:900;line-height:1.02;letter-spacing:-1.5px}
-h1 .w{display:block;font-size:.5em;letter-spacing:-.5px;color:#cfd8ff;font-weight:800;margin-bottom:4px}
-h1 .d{color:#5be38f}
-.te{margin-top:10px;font-size:18px;font-weight:800;color:var(--gold)}
-.intro{margin:0 auto;text-align:center;max-width:560px;font-size:16px;line-height:1.55;color:#dfe5ff}
-/* the play card: a folded newspaper you open to play */
-.play{display:block;width:100%;max-width:560px;text-decoration:none;color:var(--ink);background:var(--paper);border-radius:16px;overflow:hidden;
-  box-shadow:0 24px 60px rgba(0,0,0,.55);transform:rotate(-1deg);transition:transform .18s ease,box-shadow .18s ease}
-.play:hover,.play:focus-visible{transform:rotate(0) translateY(-4px) scale(1.01);box-shadow:0 30px 70px rgba(0,0,0,.6);outline:none}
-.paper{padding:16px 20px 14px;background:repeating-linear-gradient(0deg,rgba(80,60,30,.035) 0 1px,transparent 1px 4px)}
-.mast{display:flex;justify-content:space-between;font:12px Georgia,"Times New Roman",serif;border-top:3px solid var(--ink);padding-top:5px}
-.mast b{font-weight:700;letter-spacing:.5px}
-.name{text-align:center;font:900 clamp(26px,6vw,38px)/1.1 Georgia,"Times New Roman",serif;margin:4px 0 2px}
-.rule{border-top:1.5px solid var(--ink);margin:4px 0 8px}
-.head{text-align:center;font:900 clamp(22px,5.2vw,32px)/1.05 Georgia,"Times New Roman",serif;text-transform:uppercase}
-.sub{text-align:center;font:700 clamp(16px,3.8vw,21px) Georgia,"Times New Roman",serif;color:var(--red);margin-top:6px}
-.cta{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 20px;background:linear-gradient(90deg,var(--deep),var(--navy2) 45%,var(--green));color:#fff}
-.cta .t b{display:block;font-size:17px;font-weight:900}
-.cta .t span{font-size:13px;opacity:.9}
-.cta .go{flex-shrink:0;background:#fff;color:var(--deep);font-weight:900;font-size:17px;border-radius:999px;padding:11px 20px;box-shadow:0 4px 0 rgba(0,0,0,.25)}
-.stats{min-height:20px;font-size:14px;font-weight:700;color:#cfd8ff;display:flex;gap:16px;flex-wrap:wrap;justify-content:center}
-.stats b{color:#fff;font-size:15px}
-footer{max-width:640px;text-align:center;font-size:12px;line-height:1.5;color:#94a0d4}
-@media (prefers-reduced-motion:reduce){.play{transition:none;transform:none}}
-@media (max-width:520px){.kicker{font-size:11px;letter-spacing:1px}.kicker:before,.kicker:after{width:14px}body{gap:16px;justify-content:flex-start;padding-top:22px}h1{font-size:38px}.te{font-size:16px;margin-top:6px}.intro{font-size:15px}.cta{padding:12px 14px}.cta .go{padding:10px 16px;font-size:16px}}
+@font-face{font-family:Anek;src:url(/site/fonts/anek-telugu-telugu.woff2) format("woff2");font-weight:400 800;font-display:swap;unicode-range:U+0951-0952,U+0964-0965,U+0C00-0C7F,U+200C-200D,U+25CC}
+@font-face{font-family:Anek;src:url(/site/fonts/anek-telugu-latin.woff2) format("woff2");font-weight:400 800;font-display:swap}
+:root{--navy:#0f1b61;--green:#00803f;--red:#c22f1d;--ink:#141a36;--soft:#525b7c;--line:#cfd6e6;--tint:#eef2fa}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:400 18px/1.5 Anek,system-ui,sans-serif;font-variant-numeric:tabular-nums}
+h1,h2,h3,p,ol,ul{margin:0;padding:0}
+ol,ul{list-style:none}
+a{color:var(--navy)}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding-inline:24px}
+.top{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 28px;padding-block:18px}
+.brand{font-weight:800;font-size:25px;color:var(--navy);text-decoration:none;letter-spacing:-.01em}
+.top small{font-size:16px;color:var(--soft);margin-right:auto}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 22px}
+.top nav a{font-weight:600;text-decoration:none;padding:6px 0}
+.top nav a:hover{text-decoration:underline;text-underline-offset:5px}
+h1{font-weight:800;font-size:clamp(38px,5vw,64px);line-height:1.04;letter-spacing:-.02em;text-wrap:balance}
+h1 b{color:var(--red);font-weight:800}
+h2{font-weight:800;font-size:clamp(28px,3.4vw,40px);line-height:1.12;letter-spacing:-.015em;text-wrap:balance}
+.te{font-size:21px;font-weight:600;color:var(--navy);line-height:1.45}
+.lede{color:var(--soft);max-width:58ch;margin-top:10px}
+.hero{background:var(--tint)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:44px;align-items:center;padding-top:52px;padding-bottom:52px}
+.hero .te{margin-top:16px}
+.find{margin-top:26px;max-width:460px}
+.find label{font-weight:600;display:block;margin-bottom:6px}
+.row{display:flex;gap:8px}
+input{font:inherit;color:inherit;flex:1;min-width:0;padding:11px 14px;border:1.5px solid var(--navy);border-radius:6px;background:#fff}
+.btn{font:inherit;font-weight:700;line-height:1.3;display:inline-block;border:1.5px solid var(--navy);background:var(--navy);color:#fff;border-radius:6px;padding:11px 20px;text-decoration:none;cursor:pointer}
+.btn:hover{background:#1d2f8f}
+.btn.alt{background:none;color:var(--navy)}.btn.alt:hover{background:var(--navy);color:#fff}
+.found{min-height:58px;margin-top:12px}
+.found b{color:var(--red)}
+.hero figure{margin:0}
+.hero figure img{width:100%;height:auto;display:block}
+figcaption{font-size:16px;color:var(--soft);margin-top:6px}
+section{padding-top:76px}
+.hit{margin-top:26px;border-top:2px solid var(--ink)}
+.hit a{display:grid;grid-template-columns:2.2em minmax(9em,13em) 1fr 7.5em;gap:14px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);text-decoration:none;color:inherit}
+.hit a:hover{background:var(--tint)}
+.hit .n{color:var(--soft)}.hit .s{font-weight:600}
+.hit .m{display:flex;align-items:center;gap:10px}.hit .m i{height:14px;background:var(--red);flex:none}
+.hit .c{text-align:right}
+.more{margin-top:20px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:30px;counter-reset:s}
+.steps li{counter-increment:s;border-top:4px solid var(--green);padding-top:14px}
+.steps h3{font-size:22px;line-height:1.25;font-weight:700}
+.steps h3:before{content:counter(s) ". "}
+.steps p{margin-top:6px;color:var(--soft)}
+.steps .btn{margin-top:14px}
+.games{background:var(--navy);color:#fff;margin-top:84px;padding:68px 0}
+.games .lede{color:#c9d2f5}
+.game{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center;margin-top:32px}
+.paper{display:block;background:#f3ecdc;color:#1d1a16;text-decoration:none;padding:22px 26px 26px;text-align:center;font-family:Georgia,"Times New Roman",serif}
+.paper small{display:block;border-top:3px solid;border-bottom:1px solid;padding:5px 0;font-size:15px}
+.paper b{display:block;font-size:clamp(26px,3.6vw,40px);line-height:1.08;margin-top:16px}
+.paper em{display:block;font-style:normal;font-weight:700;color:#b71c1c;font-size:20px;margin-top:10px}
+.game h3{font-size:30px;line-height:1.15;font-weight:800}
+.game p{margin-top:10px;color:#dfe5ff}
+.game .btn{background:#fff;color:var(--navy);border-color:#fff;margin-top:18px}.game .btn:hover{background:#dfe5ff}
+.stats{font-weight:600;min-height:27px}
+.note{font-size:15px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:28px 56px}
+.about p+p{margin-top:12px}
+.links li{border-bottom:1px solid var(--line)}
+.links a{display:block;padding:10px 0;font-weight:600}
+footer{margin-top:84px;border-top:2px solid var(--ink);padding:22px 0 48px;color:var(--soft);font-size:16px}
+footer p{max-width:78ch}footer p+p{margin-top:8px}
+@media(max-width:820px){.wrap{padding-inline:16px}.hero .wrap,.game,.about{grid-template-columns:minmax(0,1fr)}.hero .wrap{gap:28px;padding-top:32px;padding-bottom:36px}.steps{grid-template-columns:1fr;gap:26px}section{padding-top:56px}
+.hit a{grid-template-columns:1.6em 1fr auto;gap:2px 10px}.hit .m{grid-column:2/4;grid-row:2}.top small{flex-basis:60%}.top nav{gap:2px 18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<div class="band" aria-hidden="true"></div>
-
-<header>
- <div class="kicker">Nomination Day · Andhra Pradesh</div>
- <h1><span class="w">Welcome to</span>The Death of <span class="d">Democracy</span></h1>
- <div class="te">నామినేషన్ వేద్దాం, ఓటు వేద్దాం! ✊🗳️</div>
+<header class="wrap top">
+ <a class="brand" href="/">ysrcp.org</a><small>Independent supporter site</small>
+ <nav aria-label="Main"><a href="/sir">Voter roll</a><a href="#check">Get back on</a><a href="#games">Games</a><a href="#about">About</a></nav>
 </header>
 
-<a class="play" href="/gamification" aria-label="Play The Death of Democracy">
- <div class="paper">
-  <div class="mast"><span id="date"></span><b>ANDHRA PRADESH EDITION</b></div>
-  <div class="name">THE DAILY BALLOT</div>
-  <div class="rule"></div>
-  <div class="head">Democracy is killed in broad daylight.</div>
-  <div class="sub">Welcome to Andhra Pradesh.</div>
+<main>
+<div class="hero"><div class="wrap">
+ <div>
+  <h1><b>47.5 lakh</b> Andhra voters are missing from the new roll. Are you one?</h1>
+  <p class="te" lang="te">ఓటరు జాబితాలో మీ పేరు ఉందో లేదో ఇప్పుడే చూసుకోండి.</p>
+  <form class="find" id="find">
+   <label for="seat">See your constituency</label>
+   <div class="row"><input id="seat" list="seats" autocomplete="off" placeholder="e.g. Tirupati"><button class="btn">Show</button></div>
+   <datalist id="seats"></datalist>
+   <p class="found" id="found" aria-live="polite">Type a name, or pick one from the map page.</p>
+  </form>
+  <a class="btn alt" href="https://electoralsearch.eci.gov.in/">Check your own name on ECI’s site</a>
  </div>
- <div class="cta">
-  <div class="t"><b>🏛️ File your nomination</b><span>A 1-minute game · phone or desktop</span></div>
-  <div class="go">PLAY ▶</div>
+ <figure><a href="/sir" aria-label="Open the constituency map"><img src="/site/ap-map.svg" width="704" height="599" alt="Map of Andhra Pradesh’s 175 constituencies. Darker red means a larger share of 2025 voters is missing. The darkest seats are Tirupati and Kurnool."></a>
+ <figcaption>Darker red: a larger share of the seat’s 2025 voters is missing from the final SIR roll of 22 December 2026.</figcaption></figure>
+</div></div>
+
+<section class="wrap">
+ <h2>The ten hardest-hit seats are all in cities and large towns</h2>
+ <p class="lede">Share of each seat’s 2025 voters who are not on the final roll. Some died, moved or were listed twice. The roll does not say who was removed by mistake.</p>
+ <ol class="hit" id="hit"></ol>
+ <p class="more"><a class="btn" href="/sir">See all 175 seats and their booths</a></p>
+</section>
+
+<section class="wrap" id="check">
+ <h2>If your name is missing, you can apply to get back on</h2>
+ <p class="te" lang="te" style="margin-top:8px">మీ పేరు లేకపోతే, ఫారం 6 నింపి మళ్లీ దరఖాస్తు చేసుకోండి.</p>
+ <ol class="steps">
+  <li><h3>Search for your name</h3><p>Use your voter ID (EPIC) number, or your details, on the Election Commission’s search page. Check everyone in your home.</p><a class="btn" href="https://electoralsearch.eci.gov.in/">Search the roll</a></li>
+  <li><h3>Not there? File Form 6</h3><p>Form 6 adds a voter. If you are listed but moved house or your details are wrong, use Form 8. Both are free and online.</p><a class="btn" href="https://voters.eci.gov.in/">Open the voter portal</a></li>
+  <li><h3>Get help</h3><p>Call the voter helpline on <a href="tel:1950">1950</a>, or ask your Booth Level Officer. The state’s election office lists local officials.</p><a class="btn" href="https://ceoandhra.nic.in/">AP election office</a></li>
+ </ol>
+</section>
+
+<div class="games" id="games"><div class="wrap">
+ <h2>Games</h2>
+ <p class="lede">Short games about voting in Andhra Pradesh. They run in the browser, on a phone or a computer.</p>
+ <div class="game">
+  <a class="paper" href="/gamification" tabindex="-1" aria-hidden="true"><small>THE DAILY BALLOT · ANDHRA PRADESH EDITION</small><b>Democracy is killed in broad daylight.</b><em>Welcome to Andhra Pradesh.</em></a>
+  <div>
+   <h3>The Death of Democracy</h3>
+   <p>Walk your YSRCP candidate to the RO Office to file a nomination, past barricades, police lathis and TDP (Telugu Drama Party) goons. It takes about a minute.</p>
+   <p class="stats" id="stats" aria-live="polite"></p>
+   <a class="btn" href="/gamification">Play</a>
+   <p class="note">Political satire and parody. ‘Telugu Drama Party’ is our satirical name; the game is opinion and comment on reported pre-election violence, not a factual account. No real person is depicted. Contains cartoon violence against civilians, shown to criticise it.</p>
+  </div>
  </div>
-</a>
+</div></div>
 
-<p class="intro">Walk your <b>YSRCP</b> candidate to the RO Office to file a nomination. On the way: Section 144, barricades, police lathis and <b>TDP (Telugu Drama Party)</b> goons throwing stones. Democracy starts at 100%. See how long it survives.</p>
+<section class="wrap about" id="about">
+ <div>
+  <h2>About the party</h2>
+  <p style="margin-top:14px">The YSR Congress Party was founded in 2011 by Y. S. Jagan Mohan Reddy, who leads it. It won 151 of Andhra Pradesh’s 175 assembly seats in 2019 and governed the state until 2024.</p>
+  <p>This site is run by supporters. For party news, statements and leaders, use the official channels.</p>
+ </div>
+ <ul class="links">
+  <li><a href="https://www.ysrcongress.com/">Official party website</a></li>
+  <li><a href="https://www.ysrcongress.com/leaders">Party leaders</a></li>
+  <li><a href="https://x.com/YSRCParty">YSRCP on X</a></li>
+  <li><a href="https://www.facebook.com/ysrcpofficial">YSRCP on Facebook</a></li>
+  <li><a href="https://www.youtube.com/user/ysrcpofficial/">YSRCP on YouTube</a></li>
+ </ul>
+</section>
+</main>
 
-<div class="stats" id="stats" aria-live="polite"></div>
-
-<footer>Political satire and parody. ‘Telugu Drama Party’ is our satirical name; the game is opinion and comment on reported pre-election violence, not a factual account. No real person is depicted. Not an official YSRCP website. Contains cartoon violence against civilians, shown to criticise it.</footer>
+<footer><div class="wrap">
+ <p><b>Not an official YSRCP website</b>, and not connected to the Election Commission of India.</p>
+ <p>Voter figures are our own count from the rolls ECI publishes, read into tables by <a href="https://labs.s1d.me/the-eci-project">s1d labs</a>. <a href="/sir#method">How we counted, and the limits</a>. Map boundaries: India Electoral Boundaries contributors (Whistling Citizen), CC BY-SA 4.0.</p>
+</div></footer>
 
 <script>
-document.getElementById('date').textContent = new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
-// "games played so far": read-only, hidden if the counter isn't available
-fetch('/api/stats').then(function (r) { return r.ok ? r.json() : null; }).then(function (s) {
-  if (!s || !s.games) return;
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
   var n = function (v) { return Number(v).toLocaleString('en-IN'); };
-  var el = document.getElementById('stats');
-  var pl = function (v, one, many) { return '<span><b>' + n(v) + '</b> ' + (v === 1 ? one : many) + '</span>'; };
-  el.innerHTML = pl(s.games, 'game played', 'games played') + (s.players ? pl(s.players, 'player', 'players') : '');
-}).catch(function () {});
+  var seats = [];
+  var pct = function (s) { return 100 * s[4] / s[3]; };
+
+  fetch('/site/sir.json').then(function (r) { return r.json(); }).then(function (d) {
+    seats = d.seats;
+    seats.forEach(function (s) {
+      var o = document.createElement('option');
+      o.value = s[1] + ' (' + s[0] + ')'; o.label = s[2];
+      $('seats').appendChild(o);
+    });
+    var top = seats.slice().sort(function (a, b) { return pct(b) - pct(a); }).slice(0, 10);
+    $('hit').innerHTML = top.map(function (s, i) {
+      return '<li><a href="/sir#seat=' + s[0] + '"><span class="n">' + (i + 1) + '</span><span class="s">' + s[1] +
+        '</span><span class="m"><i style="width:' + (pct(s) / pct(top[0]) * 80) + '%"></i>' + pct(s).toFixed(1) +
+        '%</span><span class="c">' + n(s[4]) + '</span></a></li>';
+    }).join('');
+  }).catch(function () { $('hit').hidden = true; });
+
+  function match(v) {
+    v = v.trim().toLowerCase();
+    if (!v) return null;
+    var no = v.match(/\((\d+)\)$/) || v.match(/^(\d+)$/);
+    var by = function (f) { return seats.filter(f)[0]; };
+    if (no) return by(function (s) { return s[0] === +no[1]; });
+    return by(function (s) { return s[1].toLowerCase() === v; }) ||
+      by(function (s) { return s[1].toLowerCase().indexOf(v) === 0; }) ||
+      by(function (s) { return s[1].toLowerCase().indexOf(v) > 0; });
+  }
+  function show(strict) {
+    var s = match($('seat').value), el = $('found');
+    if (!s) { if (strict) el.textContent = 'No constituency matches that. Try the town name, or its number from 1 to 175.'; return; }
+    el.innerHTML = '<b>' + n(s[4]) + ' voters missing in ' + s[1] + '</b> (' + s[2] + '), ' + pct(s).toFixed(1) +
+      '% of its 2025 roll. <a href="/sir#seat=' + s[0] + '">See ages and booths</a>';
+  }
+  $('find').addEventListener('submit', function (e) { e.preventDefault(); show(true); });
+  $('seat').addEventListener('input', function () { if (/\(\d+\)$/.test(this.value)) show(false); });
+
+  // games played so far: read-only, hidden if the counter isn't available
+  fetch('/api/stats').then(function (r) { return r.ok ? r.json() : null; }).then(function (s) {
+    if (s && s.games) $('stats').textContent = 'Played ' + n(s.games) + (s.games === 1 ? ' time' : ' times') + (s.players ? ' by ' + n(s.players) + (s.players === 1 ? ' player' : ' players') : '');
+  }).catch(function () {});
+})();
 </script>
 </body>
 </html>

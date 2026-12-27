@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Andhra Pradesh SIR: voters missing from the final roll, by constituency</title>
+<meta name="description" content="47.5 lakh voters on Andhra Pradesh's 2025 roll are missing from the final SIR roll. Voter-by-voter comparison for all 175 constituencies.">
+<link rel="canonical" href="https://www.ysrcp.org/sir">
+<meta property="og:title" content="47.5 lakh voters missing from Andhra Pradesh's final SIR roll">
+<meta property="og:description" content="Find your constituency: how many 2025 voters are missing, who they are and which booths lost the most.">
+<meta property="og:url" content="https://www.ysrcp.org/sir">
+<meta property="og:type" content="article">
+<script>
+// Vercel Web Analytics (cookieless), as on the other pages. Not loaded on localhost.
+if (!/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)) {
+  var vaScript = document.createElement('script');
+  vaScript.defer = true; vaScript.src = '/_vercel/insights/script.js';
+  document.head.appendChild(vaScript);
+}
+</script>
+<link rel="icon" href="/site/icon.svg">
+<style>
+@font-face{font-family:Anek;src:url(/site/fonts/anek-telugu-telugu.woff2) format("woff2");font-weight:400 800;font-display:swap;unicode-range:U+0951-0952,U+0964-0965,U+0C00-0C7F,U+200C-200D,U+25CC}
+@font-face{font-family:Anek;src:url(/site/fonts/anek-telugu-latin.woff2) format("woff2");font-weight:400 800;font-display:swap}
+:root{--bg:#eef1ef;--panel:#f9fbfa;--ink:#17222b;--soft:#55636c;--line:#c5ced0;--dot:#4d6675;--red:#c22f1d;--m:#4d6675;
+--c0:#dfe5e4;--c1:#f0c5b4;--c2:#e39479;--c3:#d15f43;--c4:#a92a17;--c5:#6d1409;color-scheme:light}
+[data-theme=night]{--bg:#121a20;--panel:#1a252d;--ink:#e8eeee;--soft:#a0b0b7;--line:#33434d;--dot:#7f9cac;--red:#ff7a5e;--m:#7f9cac;
+--c0:#2a3740;--c1:#57352f;--c2:#8a4032;--c3:#c25139;--c4:#ee7a5c;--c5:#ffc3ae;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.5 Anek,system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3,p{margin:0}
+h1{font-weight:700;font-size:clamp(34px,4.6vw,58px);line-height:1.06;letter-spacing:-.015em;text-wrap:balance}
+h2{font-weight:700;font-size:clamp(27px,3.2vw,38px);line-height:1.14;letter-spacing:-.01em;text-wrap:balance;max-width:24em}
+h3{font-weight:700;font-size:21px;line-height:1.25}
+.lede{color:var(--soft);max-width:62ch;margin-top:12px}
+section{padding:72px 0 0}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0}
+.te{font-size:21px;font-weight:600;margin-right:auto}
+.home{font-weight:600;text-decoration:none;white-space:nowrap}.home:hover{text-decoration:underline}
+.seg{display:inline-flex;border:1.5px solid var(--ink);border-radius:6px;overflow:hidden}
+.seg button{border:0;background:none;padding:7px 14px;font-weight:600;font-size:16px;line-height:1.3}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:36px;align-items:center;padding-top:14px}
+.hero .big{font-size:clamp(72px,10vw,132px);font-weight:800;line-height:.9;color:var(--red);letter-spacing:-.03em;display:block}
+.hero .big small{font-size:.34em;letter-spacing:0;margin-left:.15em}
+.hero h1{margin-top:12px}
+.stage{position:relative}
+canvas{width:100%;display:block}
+.under{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;justify-content:space-between;font-size:16px;color:var(--soft)}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--ink);margin-top:44px}
+.facts div{padding:14px 18px 0 0}
+.facts b{display:block;font-size:29px;line-height:1.15}
+.facts span{color:var(--soft);font-size:16px;line-height:1.35;display:block}
+.tools{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 16px;align-items:center}
+input[type=search],select{background:var(--panel);border:1.5px solid var(--line);border-radius:6px;padding:8px 12px;min-width:0}
+input[type=search]{width:290px;max-width:100%}
+.explore{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px;align-items:start}
+.map{position:sticky;top:16px}
+svg{display:block;width:100%;height:auto;overflow:visible}
+.seat{stroke:var(--bg);stroke-width:.9;cursor:pointer}
+.seat:hover{stroke:var(--ink);stroke-width:1.8}
+.seat.on{stroke:var(--ink);stroke-width:3;stroke-linejoin:round}
+.key{display:flex;flex-wrap:wrap;margin-top:10px;font-size:15px;color:var(--soft)}
+.key span{padding-right:14px;display:flex;align-items:center;gap:6px}
+.key i{width:22px;height:13px;display:block}
+.tip{position:fixed;z-index:9;pointer-events:none;background:var(--ink);color:var(--bg);padding:7px 11px;border-radius:5px;font-size:15px;line-height:1.35;max-width:250px;display:none}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:22px 24px}
+.card .where{color:var(--soft);font-size:16px}
+.card .name{font-size:31px;line-height:1.15}
+.card .n{font-size:52px;font-weight:800;color:var(--red);line-height:1;margin-top:14px;letter-spacing:-.02em}
+.card h3{font-size:17px;margin:22px 0 6px}
+.dl{display:grid;grid-template-columns:1fr auto;gap:3px 16px;font-size:16px;margin:14px 0 0}
+.dl dt{color:var(--soft)}.dl dd{margin:0;text-align:right;font-weight:600}
+table{border-collapse:collapse;width:100%}
+th{font-weight:600;color:var(--soft);font-size:15px;text-align:left;padding:7px 10px 7px 0;border-bottom:1.5px solid var(--ink);line-height:1.25;vertical-align:bottom}
+td{padding:7px 10px 7px 0;border-bottom:1px solid var(--line);line-height:1.3}
+.r{text-align:right}
+.card table{font-size:15px}.card .r{white-space:nowrap}.card td{padding:4px 8px 4px 0}
+.scroll{overflow-x:auto}
+.rank tbody tr{cursor:pointer}.rank tbody tr:hover{background:var(--panel)}
+.rank td button{border:0;background:none;padding:0;font-weight:600;text-align:left}
+.rank .share{width:34%;min-width:170px}
+.meter{display:flex;align-items:center;gap:10px}
+.meter i{flex:none;height:13px;background:var(--red);display:block}
+.btn{display:inline-block;text-decoration:none;background:none;border:1.5px solid var(--ink);border-radius:6px;padding:8px 16px;font-weight:600;font-size:16px}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.ages{display:grid;grid-template-columns:repeat(8,1fr);gap:14px;margin-top:30px}
+.ages .cols{height:270px;display:flex;align-items:flex-end;gap:4px;border-bottom:1.5px solid var(--ink)}
+.ages .cols div{flex:1;position:relative;background:var(--m)}.ages .cols .f{background:var(--red)}
+.ages .cols span{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:15px;font-weight:600}
+.ages p{text-align:center;font-size:16px;margin-top:6px}
+.leg{display:flex;gap:20px;font-size:16px;margin-top:18px}.leg i{display:inline-block;width:13px;height:13px;margin-right:7px}
+.strip text{fill:var(--ink);font-size:15px}.strip .ax{fill:var(--soft);font-size:14px}
+.strip line{stroke:var(--line)}
+.strip circle{fill:var(--red);fill-opacity:.62;stroke:var(--bg);cursor:pointer}
+.strip circle:hover,.strip circle.on{fill-opacity:1;stroke:var(--ink);stroke-width:2}
+.notes{display:grid;grid-template-columns:1fr 1fr;gap:20px 48px;margin-top:24px}
+.notes li{margin:0 0 10px}.notes ul,.notes ol{padding-left:20px;margin:10px 0 0}
+footer{margin-top:72px;border-top:2px solid var(--ink);padding:20px 0 48px;color:var(--soft);font-size:15px}
+a{color:inherit}
+@media(max-width:860px){.map{position:static}.hero,.explore,.notes{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:1fr 1fr}section{padding-top:56px}.wrap{padding:0 16px}
+.ages{gap:6px}.ages .cols{height:200px;gap:2px}.ages .cols span{font-size:11px}.ages p{font-size:13px}.te{font-size:17px}.rank .d{display:none}.rank .share{min-width:120px}.card{padding:18px 16px}}
+@media print{.tools,.bar .seg,.under .seg,.btn{display:none}section{padding-top:32px}.card,tr{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="bar"><a class="home" href="/">← ysrcp.org</a><span class="te" lang="te">ఆంధ్రప్రదేశ్ ఓటర్ల జాబితా</span>
+<div class="seg" role="group" aria-label="Page colours"><button data-t="day">Day</button><button data-t="night">Night</button></div></header>
+<main>
+<div class="hero">
+<div><span class="big"><span id="hN"></span><small>lakh</small></span>
+<h1>voters on Andhra Pradesh’s 2025 roll are missing from the final SIR roll</h1>
+<p class="lede" id="hL"></p></div>
+<div class="stage"><canvas id="dots" role="img" aria-label="Dot map of Andhra Pradesh. Each dot is 1,000 voters; red dots are voters missing from the final SIR roll."></canvas>
+<div class="under"><span>One dot is 1,000 voters, placed at random inside their constituency.</span>
+<div class="seg" role="group" aria-label="Map state"><button data-s="0">2025 roll</button><button data-s="1">Missing after SIR</button></div></div></div>
+</div>
+<div class="facts" id="facts"></div>
+
+<section id="map"><h2>Find a constituency</h2>
+<p class="lede">Seats are shaded by how many of their 2025 voters are missing from the final roll. Pick one to see its count, who is missing, and which booths lost the most.</p>
+<div class="tools"><input type="search" id="q" list="names" placeholder="Name or number, e.g. Kadapa" aria-label="Find a constituency"><datalist id="names"></datalist>
+<div class="seg" role="group" aria-label="Colour the map by"><button data-m="rate">Share missing</button><button data-m="miss">Number missing</button></div></div>
+<div class="explore"><div class="map"><svg id="ap" role="img" aria-label="Map of the 175 constituencies, shaded by voters missing"></svg><div class="key" id="key"></div></div>
+<div class="card" id="card" aria-live="polite"></div></div></section>
+
+<section id="rank"><h2>The ten highest shares are all in city and large-town seats</h2>
+<p class="lede">All 175 constituencies, ranked. Choose a row to open it on the map.</p>
+<div class="tools"><div class="seg" role="group" aria-label="Rank by"><button data-r="rate">By share</button><button data-r="miss">By number</button></div>
+<select id="dist" aria-label="District"></select><a class="btn" href="/sir/constituencies.csv" download>All seats (CSV)</a><a class="btn" href="/sir/booths.csv" download>All 46,386 booths (CSV)</a></div>
+<div class="scroll"><table class="rank"><thead><tr><th>Rank</th><th>Constituency</th><th class="d">District</th><th class="r">2025 voters</th><th class="r">Missing</th><th class="share">Share missing</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p style="margin-top:16px"><button class="btn" id="more"></button></p></section>
+
+<section><h2>Every district, seat by seat</h2>
+<p class="lede">Each circle is one constituency; larger circles lost more voters. Districts are ordered by their overall share missing.</p>
+<div class="scroll" style="margin-top:20px"><svg class="strip" id="strip" style="min-width:680px" role="img" aria-label="Share of voters missing in each constituency, grouped by district"></svg></div></section>
+
+<section><h2>From 20 to 39, women went missing more often than men. After 40 it reverses.</h2>
+<p class="lede" id="ageL"></p>
+<div class="leg"><span><i style="background:var(--red)"></i>Women</span><span><i style="background:var(--m)"></i>Men</span></div>
+<div class="ages" id="ages"></div></section>
+
+<section id="method"><h2>How this was counted, and what it cannot say</h2>
+<div class="notes"><div><h3>The count</h3><ol id="how"></ol></div>
+<div><h3>Limits</h3><ul>
+<li><b>Missing does not mean wrongly deleted.</b> People come off a roll because they died, moved, were listed twice or did not return the form. The rolls do not print the reason.</li>
+<li><b>Rolls keep changing.</b> This uses the final roll published on 22 December 2026. People can still apply to be added, so later rolls will differ.</li>
+<li><b>Nothing here shows party support.</b> The rolls hold no party information.</li>
+<li>The rolls were read from ECI’s PDFs by OCR. As a check, our count equals the total ECI printed for 46,281 of 46,367 booths on the 2025 roll and 49,618 of 50,324 on the final roll.</li>
+<li>One booth’s 2025 list (Tanuku, part 140) was not available. Booth numbers are those of the 2025 roll and may differ in the final roll.</li>
+<li>Check any figure against the ECI PDF before quoting it in a formal complaint.</li></ul></div></div></section>
+</main>
+<footer>Rolls: Election Commission of India, read into tables by <a href="https://labs.s1d.me/the-eci-project">s1d labs</a> (S01-2025-FIR, S01-2026-DR and S01-2026-SIR-FIR-1). Boundaries: <a href="https://github.com/Marma-Fintech-Organization/india-electoral-boundaries">India Electoral Boundaries contributors (Whistling Citizen)</a>, CC BY-SA 4.0, simplified; approximate. Typeface: Anek Telugu, OFL. Not an official YSRCP website, and not an official ECI product.</footer>
+</div><div class="tip" id="tip"></div>
+<script>
+(()=>{
+const D=__DATA__,L=D.seats,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const F=n=>n.toLocaleString('en-IN'),P=(n,d=1)=>n.toFixed(d)+'%',lakh=(n,d=1)=>(n/1e5).toFixed(d);
+const sum=(k,l=L)=>l.reduce((a,t)=>a+t[k],0),esc=s=>s.replace(/[&<>"]/g,c=>`&#${c.charCodeAt()};`);
+L.forEach(t=>t.rate=100*t.miss/t.base);
+const rk={};for(const k of['rate','miss'])[...L].sort((a,b)=>b[k]-a[k]).forEach((t,i)=>(rk[t.ac]??={})[k]=i+1);
+const T={base:sum('base'),miss:sum('miss'),new:sum('new'),final:sum('final'),back:sum('back'),late:sum('late'),draftMiss:sum('draftMiss'),F:sum('missF'),M:sum('missM')};
+const ages=[...Array(8)].map((_,i)=>[0,1,2,3].map(j=>L.reduce((a,t)=>a+t.age[i][j],0)));
+const AN=['18–19','20–29','30–39','40–49','50–59','60–69','70–79','80+'];
+const press=(sel,b)=>$$(sel).forEach(x=>x.setAttribute('aria-pressed',x===b));
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+$('#hN').textContent=lakh(T.miss);
+$('#hL').textContent=`That is ${P(100*T.miss/T.base)} of the ${lakh(T.base)} lakh people on the roll before the Special Intensive Revision, or about one in ${Math.round(T.base/T.miss)}. Each was looked for by voter ID across the whole state, not just their own seat.`;
+const top=[...L].sort((a,b)=>b.rate-a.rate),fifth=L.filter(t=>t.rate>=20).length;
+$('#facts').innerHTML=[[P(top[0].rate,0),`of voters missing in ${top[0].name}, the highest share`],[fifth,'seats lost a fifth or more of their 2025 voters'],[F(T.back),`of those missing from the draft came back in the final roll, while ${lakh(T.late,2)} lakh more were removed`],[lakh(T.new)+' lakh','people on the final roll were not on the 2025 roll, mostly young voters']].map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('');
+
+/* theme */
+function theme(t){document.documentElement.dataset.theme=t;press('[data-t]',$(`[data-t=${t}]`));draw()}
+$$('[data-t]').forEach(b=>b.onclick=()=>theme(b.dataset.t));
+
+/* dot map */
+const cv=$('#dots'),cx=cv.getContext('2d');let dots=[],prog=0,raf;
+(function(){let s=7;const rnd=()=>(s=(s*16807)%2147483647)/2147483647;
+const t2=document.createElement('canvas').getContext('2d');let carryB=0,carryM=0;
+for(const t of L){const p=new Path2D(t.path),n=t.path.match(/-?[\d.]+/g).map(Number);let a=1e9,b=-1e9,c=1e9,d=-1e9;
+for(let i=0;i<n.length;i+=2){a=Math.min(a,n[i]);b=Math.max(b,n[i]);c=Math.min(c,n[i+1]);d=Math.max(d,n[i+1])}
+carryB+=t.base/1e3;carryM+=t.miss/1e3;const N=Math.round(carryB),M=Math.round(carryM);carryB-=N;carryM-=M;
+for(let i=0,g=0;i<N&&g<N*60;g++){const x=a+rnd()*(b-a),y=c+rnd()*(d-c);if(t2.isPointInPath(p,x,y)){dots.push([x,y,i<M?rnd():-1]);i++}}}
+for(let i=dots.length-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[dots[i],dots[j]]=[dots[j],dots[i]]}})();
+function draw(){const w=cv.clientWidth;if(!w)return;const r=Math.min(devicePixelRatio||1,2),h=w*D.h/D.w;if(cv.width!==Math.round(w*r)){cv.width=Math.round(w*r);cv.height=Math.round(h*r)}
+const k=cv.width/D.w,cs=getComputedStyle(document.documentElement);cx.clearRect(0,0,cv.width,cv.height);
+const q=Math.max(1.5,2.1*k);const A=cs.getPropertyValue('--dot'),B=cs.getPropertyValue('--red');
+/* grey and red alternate in batches so red never sits on top of all the grey in dense seats */
+for(let i=0;i<dots.length;i+=700){const c=dots.slice(i,i+700);cx.globalAlpha=1-.65*prog;cx.fillStyle=A;for(const d of c)if(d[2]<0||d[2]>prog)cx.fillRect(d[0]*k,d[1]*k,q,q);
+cx.globalAlpha=1;cx.fillStyle=B;for(const d of c)if(d[2]>=0&&d[2]<=prog)cx.fillRect(d[0]*k,d[1]*k,q,q)}}
+function go(to){press('[data-s]',$(`[data-s="${to}"]`));cancelAnimationFrame(raf);if(still){prog=to;return draw()}
+const from=prog,t0=performance.now();(function f(t){const u=Math.min(1,Math.max(0,(t-t0)/1800));prog=from+(to-from)*u;draw();if(u<1)raf=requestAnimationFrame(f)})(t0)}
+$$('[data-s]').forEach(b=>b.onclick=()=>go(+b.dataset.s));
+new ResizeObserver(draw).observe(cv);
+
+/* tooltip */
+const tip=$('#tip');
+function hover(el,f){el.addEventListener('pointermove',e=>{const t=f(e);if(!t){tip.style.display='none';return}
+tip.innerHTML=`<b>${esc(t.name)}</b><br>${F(t.miss)} missing, ${P(t.rate)}`;tip.style.display='block';
+tip.style.left=Math.min(e.clientX+14,innerWidth-tip.offsetWidth-8)+'px';tip.style.top=Math.max(8,e.clientY-tip.offsetHeight-12)+'px'});el.addEventListener('pointerleave',()=>tip.style.display='none')}
+const by=Object.fromEntries(L.map(t=>[t.ac,t])),of=e=>by[e.target.dataset?.ac];
+
+/* choropleth */
+const cuts={rate:[7,10,14,20,25],miss:[15e3,22e3,30e3,45e3,6e4]},lab={rate:v=>v+'%',miss:v=>v/1e3+',000'};
+const ap=$('#ap');ap.setAttribute('viewBox',`-4 -4 ${D.w+8} ${D.h+8}`);
+ap.innerHTML=L.map(t=>`<path class="seat" data-ac="${t.ac}" d="${t.path}"/>`).join('');
+function paint(m){press('[data-m]',$(`[data-m=${m}]`));const c=cuts[m];$$('.seat').forEach(p=>p.style.fill=`var(--c${c.filter(v=>by[p.dataset.ac][m]>=v).length})`);
+$('#key').innerHTML=[...Array(6)].map((_,i)=>`<span><i style="background:var(--c${i})"></i>${i?i<5?`${lab[m](c[i-1])} to ${lab[m](c[i])}`:`${lab[m](c[4])} or more`:`under ${lab[m](c[0])}`}</span>`).join('')}
+$$('[data-m]').forEach(b=>b.onclick=()=>paint(b.dataset.m));hover(ap,of);ap.onclick=e=>of(e)&&pick(of(e).ac);
+
+function summary(t){return `${t.name} (AC ${t.ac}, ${t.dist}): ${F(t.miss)} of ${F(t.base)} voters on the 2025 final roll (${P(t.rate)}) are missing from the final SIR roll of 22 December 2026. Rank ${rk[t.ac].rate} of 175 by share. Missing includes deaths, moves and duplicates; the roll does not give reasons.`}
+function pick(ac,jump){const t=by[ac];if(!t)return;$$('.seat.on,.strip .on').forEach(x=>x.classList.remove('on'));
+const p=$(`.seat[data-ac="${ac}"]`);p.classList.add('on');ap.append(p);$(`.strip [data-ac="${ac}"]`)?.classList.add('on');
+const mx=Math.max(...t.age.flatMap(a=>[a[0]?a[1]/a[0]:0,a[2]?a[3]/a[2]:0]));
+const ag=t.age.map((a,i)=>{const f=a[0]?100*a[1]/a[0]:0,m=a[2]?100*a[3]/a[2]:0,b=(v,c)=>`<div style="display:flex;align-items:center;gap:7px;line-height:1.15"><i style="height:8px;width:${v/mx*.72}%;background:var(${c})"></i>${P(v)}</div>`;return `<tr><td>${AN[i]}</td><td style="width:82%">${b(f,'--red')}${b(m,'--m')}</td></tr>`}).join('');
+$('#card').innerHTML=`<p class="where">No. ${t.ac}, ${t.dist} district</p><h3 class="name" style="margin:0">${t.name}</h3>
+<p class="n">${F(t.miss)}</p><p>voters missing, ${P(t.rate)} of the 2025 roll</p>
+<dl class="dl"><dt>Rank by share</dt><dd>${rk[ac].rate} of 175</dd><dt>Rank by number</dt><dd>${rk[ac].miss} of 175</dd><dt>On the 2025 roll</dt><dd>${F(t.base)}</dd><dt>Women / men missing</dt><dd>${F(t.missF)} / ${F(t.missM)}</dd><dt>Moved to another seat (not counted)</dt><dd>${F(t.moved)}</dd><dt>Missing at the draft stage</dt><dd>${F(t.draftMiss)}</dd><dt>New names on the final roll</dt><dd>${F(t.new)}</dd><dt>Total on the final roll</dt><dd>${F(t.final)}</dd></dl>
+<h3>Share missing by age</h3><p class="where" style="font-size:15px">Upper bar women, lower bar men</p><table>${ag}</table>
+<h3>Booths with the highest share missing</h3><div class="scroll"><table><thead><tr><th>Part</th><th>Main locality</th><th class="r">Missing</th><th class="r">Share</th></tr></thead>${t.top.map(b=>`<tr><td>${b[0]}</td><td>${esc(b[3])||'not read'}</td><td class="r">${F(b[2])} of ${F(b[1])}</td><td class="r">${P(100*b[2]/b[1],0)}</td></tr>`).join('')}</table></div>
+<p style="margin-top:18px"><button class="btn" id="copy">Copy summary</button></p>`;
+$('#copy').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText(summary(t));b.textContent='Copied'}catch{prompt('Copy this summary',summary(t))}};
+history.replaceState(null,'','#seat='+ac);if(jump)$('#map').scrollIntoView()}
+$('#names').innerHTML=L.map(t=>`<option value="${t.name} (${t.ac})">${t.dist}</option>`).join('');
+function find(v,loose){v=v.trim().toLowerCase();if(!v)return;const n=v.match(/\((\d+)\)$/)||v.match(/^(\d+)$/);const t=n?by[n[1]]:L.find(t=>t.name.toLowerCase()===v)||loose&&(L.find(t=>t.name.toLowerCase().startsWith(v))||L.find(t=>t.name.toLowerCase().includes(v)));
+if(t)pick(t.ac);else if(loose){$('#q').setCustomValidity('No constituency matches that');$('#q').reportValidity()}}
+$('#q').oninput=e=>{e.target.setCustomValidity('');if(/\(\d+\)$/.test(e.target.value))find(e.target.value)};$('#q').onkeydown=e=>{if(e.key==='Enter')find(e.target.value,1)};
+
+/* ranking */
+let by2='rate',all=false;const ds=[...new Set(L.map(t=>t.dist))].sort();
+$('#dist').innerHTML='<option value="">All districts</option>'+ds.map(d=>`<option>${d}</option>`).join('');
+function table(){press('[data-r]',$(`[data-r=${by2}]`));const d=$('#dist').value,l=L.filter(t=>!d||t.dist===d).sort((a,b)=>b[by2]-a[by2]),show=all||d?l:l.slice(0,15);
+$('#rows').innerHTML=show.map(t=>`<tr data-ac="${t.ac}"><td>${rk[t.ac][by2]}</td><td><button>${t.name}</button></td><td class="d">${t.dist}</td><td class="r">${F(t.base)}</td><td class="r">${F(t.miss)}</td><td><div class="meter"><i style="width:${t.rate/top[0].rate*60}%"></i>${P(t.rate)}</div></td></tr>`).join('');
+$('#more').hidden=!!d;$('#more').textContent=all?'Show the top 15':'Show all 175'}
+$$('[data-r]').forEach(b=>b.onclick=()=>{by2=b.dataset.r;table()});$('#dist').onchange=table;$('#more').onclick=()=>{all=!all;table()};
+$('#rows').onclick=e=>{const r=e.target.closest('tr');r&&pick(+r.dataset.ac,1)};
+
+/* district strip */
+(function(){const g=ds.map(d=>{const l=L.filter(t=>t.dist===d);return{d,l,r:100*sum('miss',l)/sum('base',l)}}).sort((a,b)=>b.r-a.r),rh=31,x0=250,x=v=>x0+v/33*(1080-x0),H=g.length*rh+34;
+const s=$('#strip');s.setAttribute('viewBox',`0 0 1100 ${H}`);
+s.innerHTML=[0,10,20,30].map(v=>`<line x1="${x(v)}" x2="${x(v)}" y1="22" y2="${H}"/><text class="ax" x="${x(v)}" y="14" text-anchor="middle">${v}%</text>`).join('')+g.map((q,i)=>{const y=40+i*rh;return `<text x="0" y="${y+5}">${q.d}</text><text class="ax" x="${x0-14}" y="${y+5}" text-anchor="end">${P(q.r)}</text><line x1="${x0}" x2="1080" y1="${y}" y2="${y}"/>`+[...q.l].sort((a,b)=>b.miss-a.miss).map(t=>`<circle data-ac="${t.ac}" cx="${x(t.rate)}" cy="${y}" r="${Math.sqrt(t.miss)/24}"/>`).join('')}).join('');
+hover(s,of);s.onclick=e=>of(e)&&pick(of(e).ac,1)})();
+
+/* ages */
+const ar=ages.map(a=>[100*a[1]/a[0],100*a[3]/a[2]]),am=Math.max(...ar.flat()),old=ages.slice(6).reduce((s,a)=>s+a[1]+a[3],0);
+$('#ages').innerHTML=ar.map((a,i)=>`<div><div class="cols"><div class="f" style="height:${a[0]/am*90}%"><span>${a[0].toFixed(0)}%</span></div><div style="height:${a[1]/am*90}%"><span>${a[1].toFixed(0)}%</span></div></div><p>${AN[i]}</p></div>`).join('');
+$('#ageL').textContent=`Share of 2025 voters missing from the final roll, by age in 2025. Losses are steepest among the oldest, where deaths are most common. But voters aged 70 and over are only ${P(100*old/T.miss,0)} of all those missing.`;
+$('#how').innerHTML=[`Start with everyone on the 2025 final roll, leaving out entries already struck off and repeat entries: ${F(T.base)} voters.`,`Look for each voter ID anywhere on the final SIR roll, leaving out entries stamped as deleted. ${F(sum('moved'))} people turned up in a different seat, so they are not counted as missing.`,`Look again by name, relative’s name, gender and age within the seat, in case an ID was misread or reissued. That found ${F(sum('rematched'))} more.`,`Set aside ${F(sum('unclear'))} entries whose ID could not be read. The remaining ${F(T.miss)} are missing.`,`The final roll has ${F(T.final)} names in all, including ${F(T.new)} who were not on the 2025 roll. Comparing only the totals would hide that many of the losses.`].map(x=>`<li>${x}</li>`).join('');
+
+paint('rate');table();
+const h=location.hash.match(/^#seat=(\d+)$/);pick(h&&by[h[1]]?+h[1]:top[0].ac,!!h);
+theme(matchMedia('(prefers-color-scheme:dark)').matches?'night':'day');
+press('[data-s]',$('[data-s="0"]'));setTimeout(()=>go(1),still?0:900);
+})();
+</script>
+</body></html>
