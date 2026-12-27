@@ -1,6 +1,6 @@
 # ysrcp.org
 
-The site at https://www.ysrcp.org, an independent supporter site (not an official YSRCP website). Pushing to `main`
+The site at https://www.ysrcp.org (not an official YSRCP website). Pushing to `main`
 deploys it on Vercel.
 
 | Page | Source |
